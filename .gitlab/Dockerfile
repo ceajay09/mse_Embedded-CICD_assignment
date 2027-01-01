@@ -1,6 +1,6 @@
 # Docker file for a CI/CD pipeline
 
-FROM ubuntu:24.04
+FROM ubuntu:24.10
 
 # folder for downloaded files
 WORKDIR /apps
