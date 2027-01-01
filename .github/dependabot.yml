@@ -1,0 +1,47 @@
+version: 2
+updates:
+  - package-ecosystem: docker
+    directory: "/.devcontainer"
+    schedule:
+      interval: weekly
+    allow:
+      - dependency-type: all
+        update-types:
+          - "version-update:semver-patch"
+          - "version-update:semver-minor"
+  - package-ecosystem: docker
+    directory: "/.docker"
+    schedule:
+      interval: weekly
+    allow:
+      - dependency-type: all
+        update-types:
+          - "version-update:semver-patch"
+          - "version-update:semver-minor"
+  - package-ecosystem: docker
+    directory: "/.github"
+    schedule:
+      interval: weekly
+    allow:
+      - dependency-type: all
+        update-types:
+          - "version-update:semver-patch"
+          - "version-update:semver-minor"
+  - package-ecosystem: docker
+    directory: "/.gitlab"
+    schedule:
+      interval: weekly
+    allow:
+      - dependency-type: all
+        update-types:
+          - "version-update:semver-patch"
+          - "version-update:semver-minor"
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    allow:
+      - dependency-type: all
+        update-types:
+          - "version-update:semver-patch"
+          - "version-update:semver-minor"
