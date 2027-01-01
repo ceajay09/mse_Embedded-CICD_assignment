@@ -18,6 +18,10 @@ updates:
         update-types:
           - "version-update:semver-patch"
           - "version-update:semver-minor"
+    ignore:
+      - dependency-name: ubuntu
+        versions:
+          - "24.10"
   - package-ecosystem: docker
     directory: "/.github"
     schedule:
@@ -27,6 +31,10 @@ updates:
         update-types:
           - "version-update:semver-patch"
           - "version-update:semver-minor"
+    ignore:
+      - dependency-name: ubuntu
+        versions:
+          - "24.10"
   - package-ecosystem: docker
     directory: "/.gitlab"
     schedule:
@@ -36,6 +44,10 @@ updates:
         update-types:
           - "version-update:semver-patch"
           - "version-update:semver-minor"
+    ignore:
+      - dependency-name: ubuntu
+        versions:
+          - "24.10"
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
